@@ -1,0 +1,79 @@
+Step 1: .Download Node.Js from the Node web site first.
+
+Step 2:
+> npx create-react-app digital-ocean-tutorial-demo-naim
+
+Step 3:
+create-react-app@5.1.0 (required)
+
+Step 4:
+NOTE: [These commmands will be used later.]
+
+> npm start
+    Starts the development server.
+
+> npm run build
+    Bundles the app into static files for production.
+
+ > npm test
+ > npm start
+    Starts the development server.
+
+ > npm run build
+    Bundles the app into static files for production.
+
+  > npm test
+    Starts the test runner.
+
+   > npm run eject
+    Removes this tool and copies build      dependencies, configuration files and scripts into the app directory. If you do this, you can’t go back!
+
+We suggest that you begin by typing:
+
+    >  cd digital-ocean-tutorial-demo-naim
+    >  npm start
+
+Happy hacking!
+    Starts the test runner.
+
+>  npm run eject
+ Removes this tool and copies build dependencies, configuration files and scripts into the app directory. If you do this, you can’t go back!
+
+
+Step 5:
+NOTE:
+your_file_path will be your current path. If you are a macOS user, it will be something
+like /Users/your_username ; if you are on an Ubuntu server, it will say something like /ho
+me/your_username.
+
+Step6:
+NOTE: There is another package manager for JavaScript called yarn. It’s supported by Facebook and does many of the same things as npm . Originally, yarn provided new functionality such as lock files, but now these are implemented in npm as well. yarn also includes a few other features such as offline caching. Further differences can be found on the yarn documentation.
+
+If you have previously installed yarn on your system, you will see a list of yarn
+commands such as yarn start that work the same as npm commands. You can run npm commands even if you have yarn installed. If you prefer yarn , just replace npm with yarn in any future commands. The results will be the same.
+
+##################################################################
+##################################################################
+##################################################################
+After Step 3 start from here:
+##################################################################
+##################################################################
+##################################################################
+
+Step 7:
+The build Script:
+> npm run build
+Note: https://cra.link/deployment (More about deployment)
+
+Step 8:
+The test Script:
+npm test
+
+Step 8:
+The eject Script
+NOTE:
+The value in Create React App is that you don’t have to worry about a significant amount of configuration. Building modern JavaScript applications requires a lot of tooling from build systems, such as Webpack, to compilation tools, such as Babel. Create React App handles all the configuration for you, so ejecting means dealing with this complexity yourself.
+
+Step 9:
+Starting the Server:
+npm start
